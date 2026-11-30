@@ -1,0 +1,7 @@
+.event-card { overflow: hidden; transition: transform .2s, border-color .2s; }
+.event-card:hover { transform: translateY(-4px); border-color: var(--accent); }
+.event-art { display: grid; place-items: center; height: 143px; color: var(--accent); background: repeating-radial-gradient(ellipse at 65% 150%, #d4a82128 0 1px, transparent 2px 15px), #221e14; }
+.art-1 { background: repeating-linear-gradient(145deg, #b4a69128 0 1px, transparent 2px 17px), #22232a; }
+.art-2 { background: repeating-conic-gradient(from 50deg at 25% 85%, #d4a82132 0deg 1deg, transparent 1deg 14deg), #262218; }
+.event-body { padding: 19px; }
+.event-body > div:first-child > svg { color: var(--accent); }
